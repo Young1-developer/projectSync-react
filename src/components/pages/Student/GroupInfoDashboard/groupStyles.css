@@ -1,0 +1,28 @@
+@keyframes shimmer {
+    0% { background-position: -468px 0 }
+    100% { background-position: 468px 0 }
+}
+.shimmer {
+    background: #f6f7f8;
+    background-image: linear-gradient(to right, #f6f7f8 0%, #e9ebee 20%, #f6f7f8 40%, #f6f7f8 100%);
+    background-repeat: no-repeat;
+    background-size: 800px 100%;
+    display: inline-block;
+    position: relative;
+    animation: shimmer 1.5s infinite linear;
+    border-radius: 4px;
+    min-height: 20px;
+}
+.group-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.group-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.member-item {
+    transition: background-color 0.2s ease;
+}
+.member-item:hover {
+    background-color: #f8f9fa;
+}

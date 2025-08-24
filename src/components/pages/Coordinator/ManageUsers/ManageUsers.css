@@ -1,0 +1,94 @@
+/* Animations and transitions */
+.table tr {
+    transition: all 0.2s ease-in-out;
+}
+
+.table tr:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+    transform: translateX(4px);
+}
+
+.nav-link {
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    transform: translateY(-1px);
+}
+
+/* Toast animations */
+.toast.show {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Status badges */
+.badge.verified {
+    background-color: #198754;
+}
+
+.badge.unverified {
+    background-color: #dc3545;
+}
+
+/* Table action buttons */
+.btn-action {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.btn-action + .btn-action {
+    margin-left: 0.25rem;
+}
+
+/* Skeleton loading animation */
+.skeleton {
+    animation: pulse 1.5s infinite;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.06) 25%,
+        rgba(0, 0, 0, 0.12) 37%,
+        rgba(0, 0, 0, 0.06) 63%
+    );
+    background-size: 400% 100%;
+}
+
+@keyframes pulse {
+    0% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0 50%;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-header .row > div:not(:last-child) {
+        margin-bottom: 1rem;
+    }
+    
+    .btn-group {
+        width: 100%;
+    }
+    
+    .text-md-end {
+        text-align: left !important;
+    }
+    
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+

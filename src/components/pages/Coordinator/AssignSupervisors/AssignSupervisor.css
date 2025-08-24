@@ -1,0 +1,119 @@
+/* Card animations and hover effects */
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Supervisor selection styles */
+.supervisor-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.supervisor-item {
+    cursor: pointer;
+    padding: 1rem;
+    border-radius: 8px;
+    transition: all 0.2s;
+    border: 1px solid #dee2e6;
+    margin-bottom: 0.5rem;
+}
+
+.supervisor-item:hover {
+    background-color: #f8f9fa;
+    border-color: #0d6efd;
+}
+
+.supervisor-item.selected {
+    background-color: #e7f1ff;
+    border-color: #0d6efd;
+}
+
+/* Student table styles */
+.table th {
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 1;
+}
+
+.student-row {
+    transition: background-color 0.2s;
+}
+
+.student-row:hover {
+    background-color: #f8f9fa;
+}
+
+.student-row.selected {
+    background-color: #e7f1ff;
+}
+
+/* Load indicator */
+.load-indicator {
+    height: 4px;
+    background-color: #e9ecef;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.load-bar {
+    height: 100%;
+    transition: width 0.3s;
+}
+
+/* Status badges */
+.badge-verified {
+    background-color: #198754;
+}
+
+.badge-unverified {
+    background-color: #dc3545;
+}
+
+.badge-overloaded {
+    background-color: #ffc107;
+    color: #000;
+}
+
+/* Toast animations */
+.toast {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Modal animations */
+.modal.fade .modal-dialog {
+    transform: scale(0.8);
+    transition: transform 0.3s ease-out;
+}
+
+.modal.show .modal-dialog {
+    transform: scale(1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .supervisor-list {
+        max-height: 300px;
+    }
+}
+

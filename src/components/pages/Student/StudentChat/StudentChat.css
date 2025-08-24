@@ -1,0 +1,78 @@
+.chat-container {
+    max-width: 800px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.chat-header {
+    background-color: #0d6efd;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+}
+.chat-nav {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+}
+.chat-nav .nav-link {
+    color: #495057;
+    border-radius: 0;
+}
+.chat-nav .nav-link.active {
+    background-color: white;
+    color: #0d6efd;
+    border-bottom: 2px solid #0d6efd;
+}
+.messages {
+    height: 400px;
+    overflow-y: auto;
+    padding: 15px;
+    background-color: #f8f9fa;
+}
+.message {
+    max-width: 75%;
+    margin-bottom: 15px;
+    animation: fadeIn 0.3s ease;
+}
+.incoming {
+    align-self: flex-start;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 0 10px 10px 10px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+.outgoing {
+    align-self: flex-end;
+    background: #0d6efd;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px 0 10px 10px;
+}
+.message-time {
+    font-size: 11px;
+    color: #6c757d;
+    margin-top: 5px;
+    text-align: right;
+}
+.outgoing .message-time {
+    color: rgba(255,255,255,0.7);
+}
+.chat-input {
+    padding: 15px;
+    border-top: 1px solid #ddd;
+    background: white;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 576px) {
+    .messages {
+        height: 300px;
+    }
+    .message {
+        max-width: 85%;
+    }
+}
